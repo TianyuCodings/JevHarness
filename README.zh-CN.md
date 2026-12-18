@@ -215,3 +215,17 @@ Python 项目要求 Python 3.11+。执行 Python 代码的节点目前需要受�
 | [`website/`](website/) | 只读演示网站及其部署适配器 |
 
 底层接口与优化方法见 [TypeSafe 的判断原语](https://docs.typesafe.ai/primitives)和 [GEPA 的候选选择文档](https://gepa-ai.github.io/gepa/guides/candidate-selection/)。
+
+## 引用
+
+如果 JevHarness 对你的研究有帮助，欢迎引用。仓库页面右侧的 **Cite this repository** 按钮（来自 [`CITATION.cff`](CITATION.cff)）给出的是同一条目。
+
+```bibtex
+@misc{chen2026jevharness,
+  author       = {Chen, Tianyu},
+  title        = {JevHarness: LLM-Authored Decision Harnesses},
+  year         = {2026},
+  howpublished = {GitHub repository},
+  url          = {https://github.com/TianyuCodings/JevHarness}
+}
+```

@@ -215,3 +215,17 @@ The package and imports retain the names `auto-jev` and `auto_jev`. Provider ada
 | [`website/`](website/) | Read-only demonstration and its deployment adapter |
 
 See [TypeSafe's judgment primitives](https://docs.typesafe.ai/primitives) and [GEPA's candidate selection documentation](https://gepa-ai.github.io/gepa/guides/candidate-selection/) for the underlying interfaces and optimization method.
+
+## Citation
+
+If you use JevHarness in your research, please cite it. The **Cite this repository** button on the repository page (from [`CITATION.cff`](CITATION.cff)) gives the same entry.
+
+```bibtex
+@misc{chen2026jevharness,
+  author       = {Chen, Tianyu},
+  title        = {JevHarness: LLM-Authored Decision Harnesses},
+  year         = {2026},
+  howpublished = {GitHub repository},
+  url          = {https://github.com/TianyuCodings/JevHarness}
+}
+```
