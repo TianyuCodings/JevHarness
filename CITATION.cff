@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use JevHarness, please cite it as below."
+type: software
+title: "JevHarness: LLM-Authored Decision Harnesses"
+abstract: "LLM-authored task-specific Jev harnesses with optional full-trajectory reward reflection and GEPA evolution."
+authors:
+  - family-names: Chen
+    given-names: Tianyu
+    orcid: "https://orcid.org/0009-0009-2219-0099"
+repository-code: "https://github.com/TianyuCodings/JevHarness"
+url: "https://github.com/TianyuCodings/JevHarness"
+date-released: "2026-09-21"
+keywords:
+  - LLM agents
+  - harness
+  - GEPA
